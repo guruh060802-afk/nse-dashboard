@@ -1,69 +1,69 @@
 {
-  "asOfIST": "03 Dec 2026 10:28",
-  "generatedISO": "2026-12-03T10:28:18.286114+05:30",
+  "asOfIST": "03 Dec 2026 12:48",
+  "generatedISO": "2026-12-03T12:48:55.335389+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
-      "price": 3385.4,
+      "price": 3401.0,
       "prevClose": 3450.0,
       "source": "NSE",
       "symbol": "TRENT",
-      "pctChange": -1.87
+      "pctChange": -1.42
     },
     "BEL": {
-      "price": 427.7,
+      "price": 422.4,
       "prevClose": 417.5,
       "source": "NSE",
       "symbol": "BEL",
-      "pctChange": 2.44
+      "pctChange": 1.17
     },
     "DIXON": {
-      "price": 13236.0,
+      "price": 12904.0,
       "prevClose": 13187.0,
       "source": "NSE",
       "symbol": "DIXON",
-      "pctChange": 0.37
+      "pctChange": -2.15
     },
     "BHARTIARTL": {
-      "price": 2025.4,
+      "price": 2022.2,
       "prevClose": 2050.0,
       "source": "NSE",
       "symbol": "BHARTIARTL",
-      "pctChange": -1.2
+      "pctChange": -1.36
     },
     "PERSISTENT": {
-      "price": 6200.0,
+      "price": 6172.0,
       "prevClose": 6183.0,
       "source": "NSE",
       "symbol": "PERSISTENT",
-      "pctChange": 0.27
+      "pctChange": -0.18
     },
     "HAL": {
-      "price": 5454.0,
+      "price": 5430.0,
       "prevClose": 5460.0,
       "source": "NSE",
       "symbol": "HAL",
-      "pctChange": -0.11
+      "pctChange": -0.55
     },
     "CHOLAFIN": {
-      "price": 1763.9,
+      "price": 1757.3,
       "prevClose": 1778.0,
       "source": "NSE",
       "symbol": "CHOLAFIN",
-      "pctChange": -0.79
+      "pctChange": -1.16
     },
     "FEDERALBNK": {
-      "price": 352.05,
+      "price": 347.05,
       "prevClose": 357.0,
       "source": "NSE",
       "symbol": "FEDERALBNK",
-      "pctChange": -1.39
+      "pctChange": -2.79
     }
   },
   "failed": [],
   "nifty": {
-    "level": 25613.65,
-    "sma200": 24005.07,
+    "level": 25493.75,
+    "sma200": 24004.47,
     "regimeBull": true
   },
   "regimeBull": true
