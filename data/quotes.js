@@ -1,69 +1,69 @@
 window.MARKET_QUOTES = {
-  "asOfIST": "03 Dec 2026 15:32",
-  "generatedISO": "2026-12-03T15:32:34.826435+05:30",
+  "asOfIST": "04 Dec 2026 12:35",
+  "generatedISO": "2026-12-04T12:35:55.595698+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
-      "price": 3445.0,
-      "prevClose": 3450.0,
-      "source": "NSE",
+      "price": 3326.2,
+      "prevClose": 3309.0,
+      "source": "Yahoo",
       "symbol": "TRENT",
-      "pctChange": -0.14
+      "pctChange": 0.52
     },
     "BEL": {
-      "price": 424.2,
-      "prevClose": 417.5,
-      "source": "NSE",
+      "price": 419.15,
+      "prevClose": 410.65,
+      "source": "Yahoo",
       "symbol": "BEL",
-      "pctChange": 1.6
+      "pctChange": 2.07
     },
     "DIXON": {
-      "price": 13200.0,
-      "prevClose": 13187.0,
-      "source": "NSE",
+      "price": 12714.0,
+      "prevClose": 13049.0,
+      "source": "Yahoo",
       "symbol": "DIXON",
-      "pctChange": 0.1
+      "pctChange": -2.57
     },
     "BHARTIARTL": {
-      "price": 2053.9,
-      "prevClose": 2050.0,
-      "source": "NSE",
+      "price": 2057.4,
+      "prevClose": 2146.3,
+      "source": "Yahoo",
       "symbol": "BHARTIARTL",
-      "pctChange": 0.19
+      "pctChange": -4.14
     },
     "PERSISTENT": {
-      "price": 6148.0,
-      "prevClose": 6183.0,
-      "source": "NSE",
+      "price": 6161.0,
+      "prevClose": 6441.5,
+      "source": "Yahoo",
       "symbol": "PERSISTENT",
-      "pctChange": -0.57
+      "pctChange": -4.35
     },
     "HAL": {
-      "price": 5470.0,
-      "prevClose": 5460.0,
-      "source": "NSE",
+      "price": 5462.0,
+      "prevClose": 5274.2,
+      "source": "Yahoo",
       "symbol": "HAL",
-      "pctChange": 0.18
+      "pctChange": 3.56
     },
     "CHOLAFIN": {
-      "price": 1775.0,
-      "prevClose": 1778.0,
-      "source": "NSE",
+      "price": 1744.4,
+      "prevClose": 1804.1,
+      "source": "Yahoo",
       "symbol": "CHOLAFIN",
-      "pctChange": -0.17
+      "pctChange": -3.31
     },
     "FEDERALBNK": {
-      "price": 349.0,
-      "prevClose": 357.0,
-      "source": "NSE",
+      "price": 351.6,
+      "prevClose": 377.6,
+      "source": "Yahoo",
       "symbol": "FEDERALBNK",
-      "pctChange": -2.24
+      "pctChange": -6.89
     }
   },
   "failed": [],
   "nifty": {
-    "level": 25648.5,
-    "sma200": 24005.23,
+    "level": 25697.15,
+    "sma200": 24004.04,
     "regimeBull": true
   },
   "regimeBull": true
