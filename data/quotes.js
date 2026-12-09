@@ -1,69 +1,69 @@
 window.MARKET_QUOTES = {
-  "asOfIST": "08 Dec 2026 19:18",
-  "generatedISO": "2026-12-08T19:18:41.902982+05:30",
+  "asOfIST": "09 Dec 2026 21:14",
+  "generatedISO": "2026-12-09T21:14:44.741740+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
-      "price": 3302.0,
-      "prevClose": 3321.1,
+      "price": 3295.0,
+      "prevClose": 3302.0,
       "source": "NSE",
       "symbol": "TRENT",
-      "pctChange": -0.58
+      "pctChange": -0.21
     },
     "BEL": {
-      "price": 409.25,
-      "prevClose": 420.9,
+      "price": 411.7,
+      "prevClose": 409.25,
       "source": "NSE",
       "symbol": "BEL",
-      "pctChange": -2.77
+      "pctChange": 0.6
     },
     "DIXON": {
-      "price": 13666.0,
-      "prevClose": 13477.0,
+      "price": 12895.0,
+      "prevClose": 13666.0,
       "source": "NSE",
       "symbol": "DIXON",
-      "pctChange": 1.4
+      "pctChange": -5.64
     },
     "BHARTIARTL": {
-      "price": 2033.8,
-      "prevClose": 2055.0,
+      "price": 2030.9,
+      "prevClose": 2033.8,
       "source": "NSE",
       "symbol": "BHARTIARTL",
-      "pctChange": -1.03
+      "pctChange": -0.14
     },
     "PERSISTENT": {
       "price": 6425.0,
-      "prevClose": 6401.0,
+      "prevClose": 6425.0,
       "source": "NSE",
       "symbol": "PERSISTENT",
-      "pctChange": 0.37
+      "pctChange": 0.0
     },
     "HAL": {
-      "price": 5505.0,
-      "prevClose": 5445.0,
+      "price": 5438.0,
+      "prevClose": 5505.0,
       "source": "NSE",
       "symbol": "HAL",
-      "pctChange": 1.1
+      "pctChange": -1.22
     },
     "CHOLAFIN": {
-      "price": 1759.5,
-      "prevClose": 1716.8,
+      "price": 1767.7,
+      "prevClose": 1759.5,
       "source": "NSE",
       "symbol": "CHOLAFIN",
-      "pctChange": 2.49
+      "pctChange": 0.47
     },
     "FEDERALBNK": {
-      "price": 359.0,
-      "prevClose": 358.5,
+      "price": 353.6,
+      "prevClose": 359.0,
       "source": "NSE",
       "symbol": "FEDERALBNK",
-      "pctChange": 0.14
+      "pctChange": -1.5
     }
   },
   "failed": [],
   "nifty": {
-    "level": 25935.35,
-    "sma200": 24004.53,
+    "level": 25963.35,
+    "sma200": 24006.99,
     "regimeBull": true
   },
   "regimeBull": true
