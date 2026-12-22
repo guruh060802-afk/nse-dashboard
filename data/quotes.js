@@ -1,69 +1,69 @@
 window.MARKET_QUOTES = {
-  "asOfIST": "22 Dec 2026 15:12",
-  "generatedISO": "2026-12-22T15:12:30.109559+05:30",
+  "asOfIST": "22 Dec 2026 22:44",
+  "generatedISO": "2026-12-22T22:44:59.238041+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
-      "price": 3227.2,
+      "price": 3225.2,
       "prevClose": 3235.0,
       "source": "NSE",
       "symbol": "TRENT",
-      "pctChange": -0.24
+      "pctChange": -0.3
     },
     "BEL": {
-      "price": 425.9,
+      "price": 426.0,
       "prevClose": 426.15,
       "source": "NSE",
       "symbol": "BEL",
-      "pctChange": -0.06
+      "pctChange": -0.04
     },
     "DIXON": {
-      "price": 12570.0,
+      "price": 12605.0,
       "prevClose": 12740.0,
       "source": "NSE",
       "symbol": "DIXON",
-      "pctChange": -1.33
+      "pctChange": -1.06
     },
     "BHARTIARTL": {
-      "price": 1981.5,
+      "price": 1990.0,
       "prevClose": 2016.9,
       "source": "NSE",
       "symbol": "BHARTIARTL",
-      "pctChange": -1.76
+      "pctChange": -1.33
     },
     "PERSISTENT": {
-      "price": 6290.0,
+      "price": 6325.0,
       "prevClose": 6330.0,
       "source": "NSE",
       "symbol": "PERSISTENT",
-      "pctChange": -0.63
+      "pctChange": -0.08
     },
     "HAL": {
-      "price": 5752.0,
+      "price": 5750.0,
       "prevClose": 5762.5,
       "source": "NSE",
       "symbol": "HAL",
-      "pctChange": -0.18
+      "pctChange": -0.22
     },
     "CHOLAFIN": {
-      "price": 1728.3,
+      "price": 1726.8,
       "prevClose": 1743.0,
       "source": "NSE",
       "symbol": "CHOLAFIN",
-      "pctChange": -0.84
+      "pctChange": -0.93
     },
     "FEDERALBNK": {
-      "price": 338.3,
+      "price": 338.0,
       "prevClose": 336.8,
       "source": "NSE",
       "symbol": "FEDERALBNK",
-      "pctChange": 0.45
+      "pctChange": 0.36
     }
   },
   "failed": [],
   "nifty": {
-    "level": 25417.4,
-    "sma200": 24012.7,
+    "level": 25465.2,
+    "sma200": 24012.92,
     "regimeBull": true
   },
   "regimeBull": true
