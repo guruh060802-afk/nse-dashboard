@@ -1,14 +1,14 @@
 {
-  "asOfIST": "28 Dec 2026 16:07",
-  "generatedISO": "2026-12-28T16:07:54.398119+05:30",
+  "asOfIST": "29 Dec 2026 02:36",
+  "generatedISO": "2026-12-29T02:36:08.823074+05:30",
   "source": "NSE NextApi + Yahoo fallback",
   "quotes": {
     "TRENT": {
-      "price": 3197.7,
+      "price": 3211.0,
       "prevClose": 3211.0,
       "source": "NSE",
       "symbol": "TRENT",
-      "pctChange": -0.41
+      "pctChange": 0.0
     },
     "BEL": {
       "price": 413.8,
@@ -63,7 +63,7 @@
   "failed": [],
   "nifty": {
     "level": 25390.65,
-    "sma200": 24021.28,
+    "sma200": 24016.73,
     "regimeBull": true
   },
   "regimeBull": true
